@@ -181,6 +181,18 @@ export const OFFICIAL_ENTRIES: RegistryEntry[] = [
     },
   },
   {
+    name: "granola",
+    title: "Granola",
+    description:
+      "Granola is an AI notetaker for meetings. Its Model Context Protocol (MCP) server gives AI assistants access to your Granola meeting notes, transcripts, and documents so you can search and reference them in natural language.",
+    icon: "https://www.granola.ai/favicon.ico",
+    homepage: "https://docs.granola.ai/help-center/sharing/integrations/mcp",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.granola.ai/mcp"],
+    },
+  },
+  {
     name: "jetbrains",
     title: "JetBrains",
     description: "The server proxies requests from client to JetBrains IDE.",

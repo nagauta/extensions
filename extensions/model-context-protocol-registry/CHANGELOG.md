@@ -1,5 +1,9 @@
 # Model Context Protocol Registry Changelog
 
+## [Add Granola MCP Server] - 2026-06-28
+
+Add official Granola MCP Server to registry for accessing your Granola meeting notes, transcripts, and documents. Remote endpoint via mcp-remote.
+
 ## [Add Jellypod MCP Server] - 2026-06-19
 
 Add official Jellypod MCP Server to registry for creating, editing, and publishing conversational AI podcasts (podcasts, hosts, sources, episodes, and analytics). Remote endpoint via mcp-remote.
